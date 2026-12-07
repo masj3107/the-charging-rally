@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": "1.0",
-    "updatedAtUtc": "2026-12-06T18:35:07.594Z",
+    "updatedAtUtc": "2026-12-07T23:39:14.665Z",
     "lastRunStatus": "OK",
     "lastError": null
   },
@@ -730,7 +730,7 @@
       "month": 11,
       "isLocked": false,
       "inputs": {
-        "spotOreInclVat": 0,
+        "spotOreInclVat": 90.89,
         "meKWh": 165.420929,
         "neighborKWh": 236.248033
       },
@@ -742,16 +742,16 @@
       },
       "result": {
         "me": {
-          "adjustedElPriceOre": -3.75,
-          "elhandelKr": -6.2,
+          "adjustedElPriceOre": 87.14,
+          "elhandelKr": 144.15,
           "elnatKr": 67,
-          "totalKr": 60.8
+          "totalKr": 211.15
         },
         "neighbor": {
-          "adjustedElPriceOre": -3.75,
-          "elhandelKr": -8.86,
+          "adjustedElPriceOre": 87.14,
+          "elhandelKr": 205.87,
           "elnatKr": 95.68,
-          "totalKr": 86.82
+          "totalKr": 301.55
         }
       },
       "warnings": []
