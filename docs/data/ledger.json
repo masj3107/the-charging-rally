@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": "1.0",
-    "updatedAtUtc": "2026-12-31T17:44:23.174Z",
+    "updatedAtUtc": "2027-01-01T17:58:12.132Z",
     "lastRunStatus": "OK",
     "lastError": null
   },
@@ -752,6 +752,37 @@
           "elhandelKr": 205.87,
           "elnatKr": 95.68,
           "totalKr": 301.55
+        }
+      },
+      "warnings": []
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "isLocked": false,
+      "inputs": {
+        "spotOreInclVat": 0,
+        "meKWh": 191.427312,
+        "neighborKWh": 259.32284400000003
+      },
+      "appliedRates": {
+        "localDiscountOreInclVat": 3.75,
+        "gridTransferOreInclVat": 7.5,
+        "energyTaxOreInclVat": 45,
+        "norrlandDeductionOreInclVat": -12
+      },
+      "result": {
+        "me": {
+          "adjustedElPriceOre": -3.75,
+          "elhandelKr": -7.18,
+          "elnatKr": 77.53,
+          "totalKr": 70.35
+        },
+        "neighbor": {
+          "adjustedElPriceOre": -3.75,
+          "elhandelKr": -9.72,
+          "elnatKr": 105.03,
+          "totalKr": 95.31
         }
       },
       "warnings": []
